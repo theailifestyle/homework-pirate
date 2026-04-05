@@ -1,0 +1,20 @@
+{
+  "name": "homework-pirate",
+  "version": "1.0.0",
+  "description": "A 3D pirate sailing game with math and spelling challenges, built with Three.js and TypeScript.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.177.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.1",
+    "typescript": "^5.6.3",
+    "vite": "^8.0.3"
+  }
+}

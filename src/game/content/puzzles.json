@@ -1,0 +1,620 @@
+{
+  "deckhand": {
+    "english": [
+      {
+        "clue": "Pick the word for a pirate boat.",
+        "options": ["ship", "shep", "shup", "shib"],
+        "answer": "ship"
+      },
+      {
+        "clue": "Choose the word for a treasure box.",
+        "options": ["chest", "chost", "chezt", "chestt"],
+        "answer": "chest"
+      },
+      {
+        "clue": "Pick the word for the water pirates sail on.",
+        "options": ["sea", "sie", "sey", "cee"],
+        "answer": "sea"
+      },
+      {
+        "clue": "What do pirates look for?",
+        "options": ["gold", "golt", "goald", "guld"],
+        "answer": "gold"
+      },
+      {
+        "clue": "Choose the word for a pirate's helper bird.",
+        "options": ["parrot", "parot", "parrat", "perrot"],
+        "answer": "parrot"
+      },
+      {
+        "clue": "What does a pirate say? Ahoy, ___!",
+        "options": ["mate", "mait", "mat", "mote"],
+        "answer": "mate"
+      },
+      {
+        "clue": "Pirates fly this on their ship.",
+        "options": ["flag", "fleg", "fllag", "flag"],
+        "answer": "flag"
+      },
+      {
+        "clue": "Pick the word for a pirate's sharp weapon.",
+        "options": ["sword", "sord", "swird", "swored"],
+        "answer": "sword"
+      },
+      {
+        "clue": "Pirates dig in the ___.",
+        "options": ["sand", "sant", "sannd", "saned"],
+        "answer": "sand"
+      },
+      {
+        "clue": "A pirate follows this to find treasure.",
+        "options": ["map", "mep", "mapp", "mahp"],
+        "answer": "map"
+      },
+      {
+        "clue": "Pirates look through this to see far away.",
+        "options": ["eye", "aye", "ie", "eey"],
+        "answer": "eye"
+      },
+      {
+        "clue": "The pirate ship has a big white ___.",
+        "options": ["sail", "sale", "sayl", "seil"],
+        "answer": "sail"
+      },
+      {
+        "clue": "A pirate wears this on their head.",
+        "options": ["hat", "het", "hatt", "haat"],
+        "answer": "hat"
+      },
+      {
+        "clue": "Choose the word for shiny pirate coins.",
+        "options": ["coin", "coyn", "koin", "coinn"],
+        "answer": "coin"
+      },
+      {
+        "clue": "A pirate catches this from the sea.",
+        "options": ["fish", "fich", "fesh", "fissh"],
+        "answer": "fish"
+      },
+      {
+        "clue": "The sky is this color at sea.",
+        "options": ["blue", "bloo", "blew", "bluu"],
+        "answer": "blue"
+      },
+      {
+        "clue": "A pirate ties things with a ___.",
+        "options": ["rope", "rop", "roap", "roep"],
+        "answer": "rope"
+      },
+      {
+        "clue": "Pirates sail to a faraway ___.",
+        "options": ["land", "lend", "lannd", "laned"],
+        "answer": "land"
+      },
+      {
+        "clue": "The pirate ship floats on the ___.",
+        "options": ["wave", "wav", "wayv", "waev"],
+        "answer": "wave"
+      },
+      {
+        "clue": "Pirates say this when they find treasure!",
+        "options": ["yay", "yey", "yiy", "yuy"],
+        "answer": "yay"
+      }
+    ],
+    "math": [
+      {
+        "prompt": "A pirate found 2 gold coins, then found 1 more. How many coins?",
+        "options": ["3", "2", "4", "1"],
+        "answer": "3"
+      },
+      {
+        "prompt": "There are 3 parrots on the ship. 1 flies away. How many are left?",
+        "options": ["2", "3", "1", "4"],
+        "answer": "2"
+      },
+      {
+        "prompt": "A pirate has 4 swords. He gets 2 more. How many swords?",
+        "options": ["6", "5", "7", "4"],
+        "answer": "6"
+      },
+      {
+        "prompt": "5 pirates are on a ship. 2 jump off. How many are left?",
+        "options": ["3", "4", "2", "5"],
+        "answer": "3"
+      },
+      {
+        "prompt": "A treasure chest has 3 rubies and 3 diamonds. How many gems?",
+        "options": ["6", "5", "7", "4"],
+        "answer": "6"
+      },
+      {
+        "prompt": "The pirate saw 1 whale and then 1 more whale. How many whales?",
+        "options": ["2", "1", "3", "0"],
+        "answer": "2"
+      },
+      {
+        "prompt": "There are 4 ships. 1 sinks! How many ships are left?",
+        "options": ["3", "4", "2", "5"],
+        "answer": "3"
+      },
+      {
+        "prompt": "A pirate caught 2 fish in the morning and 3 at night. How many fish?",
+        "options": ["5", "4", "6", "3"],
+        "answer": "5"
+      },
+      {
+        "prompt": "The crew ate 2 bananas from a pile of 5. How many are left?",
+        "options": ["3", "4", "2", "5"],
+        "answer": "3"
+      },
+      {
+        "prompt": "A pirate has 6 cannonballs. He fires 3. How many left?",
+        "options": ["3", "2", "4", "6"],
+        "answer": "3"
+      },
+      {
+        "prompt": "3 pirates each found 1 coin. How many coins altogether?",
+        "options": ["3", "2", "4", "1"],
+        "answer": "3"
+      },
+      {
+        "prompt": "There are 5 islands on the map. The pirate visited 2. How many left to visit?",
+        "options": ["3", "4", "2", "5"],
+        "answer": "3"
+      },
+      {
+        "prompt": "A pirate has 1 eye patch and gets 1 more. How many eye patches?",
+        "options": ["2", "1", "3", "0"],
+        "answer": "2"
+      },
+      {
+        "prompt": "4 treasure chests plus 4 more treasure chests. How many chests?",
+        "options": ["8", "7", "6", "9"],
+        "answer": "8"
+      },
+      {
+        "prompt": "A pirate found 7 gold coins and gave away 2. How many left?",
+        "options": ["5", "4", "6", "3"],
+        "answer": "5"
+      },
+      {
+        "prompt": "There are 10 cannonballs. The pirate used 5. How many are left?",
+        "options": ["5", "4", "6", "3"],
+        "answer": "5"
+      },
+      {
+        "prompt": "2 parrots sit on the left shoulder, 2 on the right. How many parrots?",
+        "options": ["4", "3", "2", "5"],
+        "answer": "4"
+      },
+      {
+        "prompt": "A pirate ship has 3 sails. Another has 2. How many sails total?",
+        "options": ["5", "4", "6", "3"],
+        "answer": "5"
+      },
+      {
+        "prompt": "9 pirates minus 4 pirates. How many are left?",
+        "options": ["5", "4", "6", "3"],
+        "answer": "5"
+      },
+      {
+        "prompt": "The pirate counted 6 stars and then 2 more. How many stars?",
+        "options": ["8", "7", "9", "6"],
+        "answer": "8"
+      }
+    ]
+  },
+  "quartermaster": {
+    "english": [
+      {
+        "clue": "Choose the correctly spelled sailing tool that shows direction.",
+        "options": ["compass", "compas", "compess", "kompass"],
+        "answer": "compass"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a heavy ship hook.",
+        "options": ["anchor", "anker", "ancher", "anchorr"],
+        "answer": "anchor"
+      },
+      {
+        "clue": "Choose the correctly spelled word for land surrounded by water.",
+        "options": ["island", "iland", "iselend", "izland"],
+        "answer": "island"
+      },
+      {
+        "clue": "Pick the correctly spelled crew leader title.",
+        "options": ["captain", "captan", "capten", "captiane"],
+        "answer": "captain"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a long sea trip.",
+        "options": ["voyage", "voyege", "voyedge", "vayage"],
+        "answer": "voyage"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a pirate's stolen riches.",
+        "options": ["treasure", "tresure", "treshure", "treasur"],
+        "answer": "treasure"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a ship's wooden floor.",
+        "options": ["deck", "dek", "dekk", "decc"],
+        "answer": "deck"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a pirate's telescope.",
+        "options": ["spyglass", "spiglass", "spyglaz", "spyeglass"],
+        "answer": "spyglass"
+      },
+      {
+        "clue": "Choose the correctly spelled word for the ship's steering wheel.",
+        "options": ["rudder", "ruder", "ruddar", "ruddir"],
+        "answer": "rudder"
+      },
+      {
+        "clue": "The pirate buried his gold on a ___ beach.",
+        "options": ["secret", "secrit", "seecret", "secrett"],
+        "answer": "secret"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a pirate's flag with a skull.",
+        "options": ["jolly", "joley", "jolley", "joly"],
+        "answer": "jolly"
+      },
+      {
+        "clue": "Pick the correct spelling: The ocean was ___.",
+        "options": ["stormy", "stormi", "stormee", "stormey"],
+        "answer": "stormy"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a sea creature with eight arms.",
+        "options": ["octopus", "octapus", "ocktopus", "octopuss"],
+        "answer": "octopus"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a sunken ship.",
+        "options": ["wreck", "reck", "wrek", "wrecc"],
+        "answer": "wreck"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a pirate battle.",
+        "options": ["battle", "battel", "battl", "batle"],
+        "answer": "battle"
+      },
+      {
+        "clue": "Pick the correctly spelled word: The pirate showed great ___.",
+        "options": ["courage", "courege", "corage", "curage"],
+        "answer": "courage"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a group of pirates.",
+        "options": ["crew", "crue", "crew", "krew"],
+        "answer": "crew"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a sea danger with sharp rocks.",
+        "options": ["danger", "danjer", "dainger", "dangir"],
+        "answer": "danger"
+      },
+      {
+        "clue": "Choose the correctly spelled word: The pirate's ship was very ___.",
+        "options": ["mighty", "mitey", "mightey", "mighti"],
+        "answer": "mighty"
+      },
+      {
+        "clue": "Pick the correctly spelled word for the pirate's prison on the ship.",
+        "options": ["dungeon", "dunjen", "dungon", "dungion"],
+        "answer": "dungeon"
+      }
+    ],
+    "math": [
+      {
+        "prompt": "A pirate crew splits 12 gold coins among 3 pirates. How many does each get?",
+        "options": ["4", "3", "6", "2"],
+        "answer": "4"
+      },
+      {
+        "prompt": "Each of the 5 ships carries 6 cannons. How many cannons in total?",
+        "options": ["30", "25", "35", "20"],
+        "answer": "30"
+      },
+      {
+        "prompt": "A pirate had 45 coins and spent 18. How many are left?",
+        "options": ["27", "23", "30", "25"],
+        "answer": "27"
+      },
+      {
+        "prompt": "7 pirate ships each have 4 sails. How many sails altogether?",
+        "options": ["28", "24", "32", "21"],
+        "answer": "28"
+      },
+      {
+        "prompt": "24 cannonballs are shared equally among 8 cannons. How many per cannon?",
+        "options": ["3", "4", "2", "6"],
+        "answer": "3"
+      },
+      {
+        "prompt": "A treasure chest has 36 gems. 6 pirates share them equally. How many each?",
+        "options": ["6", "5", "7", "8"],
+        "answer": "6"
+      },
+      {
+        "prompt": "The ship traveled 15 miles on Monday and 23 miles on Tuesday. How far total?",
+        "options": ["38", "35", "40", "37"],
+        "answer": "38"
+      },
+      {
+        "prompt": "A pirate has 50 gold coins and buries 25. How many does he keep?",
+        "options": ["25", "20", "30", "15"],
+        "answer": "25"
+      },
+      {
+        "prompt": "8 pirates each caught 3 fish. How many fish in all?",
+        "options": ["24", "21", "27", "18"],
+        "answer": "24"
+      },
+      {
+        "prompt": "There are 40 coconuts split among 5 islands. How many per island?",
+        "options": ["8", "7", "9", "10"],
+        "answer": "8"
+      },
+      {
+        "prompt": "A pirate had 32 rubies and found 19 more. How many total?",
+        "options": ["51", "49", "53", "47"],
+        "answer": "51"
+      },
+      {
+        "prompt": "9 treasure maps cost 3 coins each. What is the total cost?",
+        "options": ["27", "24", "30", "21"],
+        "answer": "27"
+      },
+      {
+        "prompt": "The pirate fleet has 72 sailors on 9 ships. How many per ship?",
+        "options": ["8", "7", "9", "6"],
+        "answer": "8"
+      },
+      {
+        "prompt": "A pirate found 6 chests with 7 coins in each. How many coins total?",
+        "options": ["42", "36", "48", "35"],
+        "answer": "42"
+      },
+      {
+        "prompt": "100 coins minus 47 coins. How many are left?",
+        "options": ["53", "57", "43", "63"],
+        "answer": "53"
+      },
+      {
+        "prompt": "4 pirates each have 9 swords. How many swords altogether?",
+        "options": ["36", "32", "40", "28"],
+        "answer": "36"
+      },
+      {
+        "prompt": "56 parrots divided among 7 pirate ships. How many parrots per ship?",
+        "options": ["8", "7", "9", "6"],
+        "answer": "8"
+      },
+      {
+        "prompt": "A pirate walked 34 steps north and 28 steps east. How many steps total?",
+        "options": ["62", "58", "66", "60"],
+        "answer": "62"
+      },
+      {
+        "prompt": "A ship has 5 rows of 8 barrels. How many barrels on the ship?",
+        "options": ["40", "35", "45", "38"],
+        "answer": "40"
+      },
+      {
+        "prompt": "A pirate sold 3 gems for 12 coins each. How many coins did he earn?",
+        "options": ["36", "30", "39", "33"],
+        "answer": "36"
+      }
+    ]
+  },
+  "navigator": {
+    "english": [
+      {
+        "clue": "Choose the correctly spelled role that guides the ship.",
+        "options": ["navigator", "navigater", "navagator", "navigatir"],
+        "answer": "navigator"
+      },
+      {
+        "clue": "Pick the correctly spelled math word.",
+        "options": ["arithmetic", "arithmatic", "arithmitic", "aritmetic"],
+        "answer": "arithmetic"
+      },
+      {
+        "clue": "Choose the correctly spelled storm word.",
+        "options": ["hurricane", "huricane", "hurricain", "huriccane"],
+        "answer": "hurricane"
+      },
+      {
+        "clue": "Pick the correctly spelled bravery word.",
+        "options": ["courageous", "couragous", "corageous", "courigeous"],
+        "answer": "courageous"
+      },
+      {
+        "clue": "Choose the correctly spelled arrival word.",
+        "options": ["destination", "destanation", "destinashun", "destinaton"],
+        "answer": "destination"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a pirate's sea journey.",
+        "options": ["expedition", "expidition", "expedishun", "expidishion"],
+        "answer": "expedition"
+      },
+      {
+        "clue": "Choose the correctly spelled word for reading the stars at sea.",
+        "options": ["constellation", "constelation", "constillation", "constellashun"],
+        "answer": "constellation"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a sea creature legend.",
+        "options": ["mysterious", "misterious", "mysterius", "mystirious"],
+        "answer": "mysterious"
+      },
+      {
+        "clue": "Choose the correct spelling: The pirate showed great ___.",
+        "options": ["determination", "determanation", "determinashun", "determinition"],
+        "answer": "determination"
+      },
+      {
+        "clue": "Pick the correctly spelled word: The crew explored the ___ cave.",
+        "options": ["treacherous", "trecherous", "treacherus", "treatcherous"],
+        "answer": "treacherous"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a pirate's sworn promise.",
+        "options": ["allegiance", "allegance", "allegience", "allegience"],
+        "answer": "allegiance"
+      },
+      {
+        "clue": "Pick the correctly spelled word: The ship crossed the ___ waters.",
+        "options": ["Caribbean", "Caribean", "Carribean", "Carribbean"],
+        "answer": "Caribbean"
+      },
+      {
+        "clue": "Choose the correctly spelled word for undersea exploration.",
+        "options": ["submarine", "submarin", "sub marine", "submerine"],
+        "answer": "submarine"
+      },
+      {
+        "clue": "Pick the correctly spelled word: The ___ sank to the ocean floor.",
+        "options": ["shipwreck", "shipreck", "shipwrek", "shippwreck"],
+        "answer": "shipwreck"
+      },
+      {
+        "clue": "Choose the correctly spelled word for a pirate's faraway land.",
+        "options": ["adventure", "adventchur", "advencher", "adventur"],
+        "answer": "adventure"
+      },
+      {
+        "clue": "Pick the correctly spelled word: The navigator used ___ to find the route.",
+        "options": ["knowledge", "knowlege", "nowledge", "knowlidge"],
+        "answer": "knowledge"
+      },
+      {
+        "clue": "Choose the correctly spelled word: The treasure was ___.",
+        "options": ["magnificent", "magnificant", "magnifisent", "magnificint"],
+        "answer": "magnificent"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a dangerous whirlpool.",
+        "options": ["whirlpool", "wirlpool", "whirlpol", "wherlpool"],
+        "answer": "whirlpool"
+      },
+      {
+        "clue": "Choose the correctly spelled word: The pirate was very ___.",
+        "options": ["intelligent", "inteligent", "intelligant", "intellagent"],
+        "answer": "intelligent"
+      },
+      {
+        "clue": "Pick the correctly spelled word for a pirate's hideout.",
+        "options": ["headquarters", "headquartes", "headquaters", "headquartirs"],
+        "answer": "headquarters"
+      }
+    ],
+    "math": [
+      {
+        "prompt": "A pirate has (6 x 4) gold coins and spends 5 on supplies. How many left?",
+        "options": ["19", "21", "17", "24"],
+        "answer": "19"
+      },
+      {
+        "prompt": "The crew splits 24 gems equally among 4 pirates, then each finds 7 more. How many does each have?",
+        "options": ["13", "11", "10", "15"],
+        "answer": "13"
+      },
+      {
+        "prompt": "A ship carries (8 x 5) cannonballs and fires 9 in battle. How many remain?",
+        "options": ["31", "29", "35", "27"],
+        "answer": "31"
+      },
+      {
+        "prompt": "36 treasure maps are divided among 6 captains. Each captain finds 8 new maps. How many does each have now?",
+        "options": ["14", "12", "16", "10"],
+        "answer": "14"
+      },
+      {
+        "prompt": "A pirate fleet has (7 x 6) ships. 8 ships sink in a storm. How many survive?",
+        "options": ["34", "36", "32", "30"],
+        "answer": "34"
+      },
+      {
+        "prompt": "A treasure island has 3 caves. Each cave has 12 chests. Each chest has 5 coins. How many coins in one cave?",
+        "options": ["60", "45", "36", "72"],
+        "answer": "60"
+      },
+      {
+        "prompt": "The pirate sailed 125 miles in 5 days. How many miles per day?",
+        "options": ["25", "20", "30", "15"],
+        "answer": "25"
+      },
+      {
+        "prompt": "A crew of 9 pirates each found 8 diamonds, then lost 12 diamonds total. How many diamonds does the crew have?",
+        "options": ["60", "56", "64", "72"],
+        "answer": "60"
+      },
+      {
+        "prompt": "A pirate's treasure is worth 250 coins. He spends half and earns back 50. How many coins does he have?",
+        "options": ["175", "150", "200", "125"],
+        "answer": "175"
+      },
+      {
+        "prompt": "There are 4 ships with 7 cannons each. Each cannon fires 3 times. How many shots total?",
+        "options": ["84", "72", "96", "63"],
+        "answer": "84"
+      },
+      {
+        "prompt": "A pirate map shows 144 paces. He has walked 96. How many more paces to the treasure?",
+        "options": ["48", "52", "44", "56"],
+        "answer": "48"
+      },
+      {
+        "prompt": "The captain divides 168 gold coins equally among 8 crew members. How many does each get?",
+        "options": ["21", "18", "24", "16"],
+        "answer": "21"
+      },
+      {
+        "prompt": "A ship weighs 450 tons. After unloading cargo it weighs 287 tons. How heavy was the cargo?",
+        "options": ["163", "173", "153", "183"],
+        "answer": "163"
+      },
+      {
+        "prompt": "The pirate found 3 bags with 25 coins each, and 2 bags with 30 coins each. How many coins total?",
+        "options": ["135", "125", "145", "115"],
+        "answer": "135"
+      },
+      {
+        "prompt": "A rectangular treasure room is 9 feet long and 7 feet wide. What is its area?",
+        "options": ["63", "56", "72", "49"],
+        "answer": "63"
+      },
+      {
+        "prompt": "A pirate has 200 coins. He buries 1/4 of them and gives 1/2 away. How many does he keep?",
+        "options": ["50", "75", "100", "25"],
+        "answer": "50"
+      },
+      {
+        "prompt": "5 ships race across the ocean. The first ship sails at 12 miles per hour for 6 hours. How far does it go?",
+        "options": ["72", "60", "84", "48"],
+        "answer": "72"
+      },
+      {
+        "prompt": "A treasure chest has 15 rubies, 22 emeralds, and 13 sapphires. How many gems total?",
+        "options": ["50", "45", "55", "40"],
+        "answer": "50"
+      },
+      {
+        "prompt": "The pirate code has 256 rules. If the captain removes 1/4 of them, how many rules remain?",
+        "options": ["192", "180", "200", "172"],
+        "answer": "192"
+      },
+      {
+        "prompt": "A pirate ship travels 18 miles north, 24 miles east, and 18 miles south. How far is it from its starting point?",
+        "options": ["24", "18", "36", "60"],
+        "answer": "24"
+      }
+    ]
+  }
+}
